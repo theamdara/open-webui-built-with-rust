@@ -1,0 +1,11 @@
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/debug/deps/yaml_rust2-6b2ebe3a1448ebee.d: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/char_traits.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/debug.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/emitter.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/parser.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/scanner.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/yaml.rs
+
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/debug/deps/libyaml_rust2-6b2ebe3a1448ebee.rmeta: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/char_traits.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/debug.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/emitter.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/parser.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/scanner.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/yaml.rs
+
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/lib.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/char_traits.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/debug.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/emitter.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/parser.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/scanner.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/yaml-rust2-0.11.1/src/yaml.rs:

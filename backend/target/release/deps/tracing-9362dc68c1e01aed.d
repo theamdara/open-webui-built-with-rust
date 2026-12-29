@@ -1,0 +1,12 @@
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/release/deps/tracing-9362dc68c1e01aed.d: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/macros.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/dispatcher.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/field.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/instrument.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/level_filters.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/span.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/subscriber.rs
+
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/release/deps/libtracing-9362dc68c1e01aed.rmeta: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/macros.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/dispatcher.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/field.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/instrument.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/level_filters.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/span.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/subscriber.rs
+
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/lib.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/macros.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/dispatcher.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/field.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/instrument.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/level_filters.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/span.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/tracing-0.1.45/src/subscriber.rs:

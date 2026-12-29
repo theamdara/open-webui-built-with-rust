@@ -1,0 +1,10 @@
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/debug/deps/parking_lot_core-d4b9ca28e8febbf0.d: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/parking_lot.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/spinwait.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/thread_parker/mod.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/word_lock.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/thread_parker/linux.rs
+
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/debug/deps/libparking_lot_core-d4b9ca28e8febbf0.rmeta: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/parking_lot.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/spinwait.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/thread_parker/mod.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/word_lock.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/thread_parker/linux.rs
+
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/lib.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/parking_lot.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/spinwait.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/thread_parker/mod.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/word_lock.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/parking_lot_core-0.10.0/src/thread_parker/linux.rs:

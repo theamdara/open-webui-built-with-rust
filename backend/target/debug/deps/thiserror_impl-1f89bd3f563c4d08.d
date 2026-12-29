@@ -1,0 +1,17 @@
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/debug/deps/thiserror_impl-1f89bd3f563c4d08.d: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/ast.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/attr.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/expand.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/fallback.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/fmt.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/generics.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/prop.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/scan_expr.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/unraw.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/valid.rs
+
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/debug/deps/libthiserror_impl-1f89bd3f563c4d08.so: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/ast.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/attr.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/expand.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/fallback.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/fmt.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/generics.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/prop.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/scan_expr.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/unraw.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/valid.rs
+
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/lib.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/ast.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/attr.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/expand.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/fallback.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/fmt.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/generics.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/prop.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/scan_expr.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/unraw.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-impl-2.0.27/src/valid.rs:
+
+# env-dep:CARGO_PKG_VERSION_PATCH=27

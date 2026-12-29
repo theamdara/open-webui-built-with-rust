@@ -1,0 +1,14 @@
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/release/deps/thiserror-f3484b5070e5bb7f.d: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/aserror.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/display.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/var.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/private.rs /home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/release/build/thiserror-7e484f2769ca6550/out/private.rs
+
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/release/deps/libthiserror-f3484b5070e5bb7f.rlib: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/aserror.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/display.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/var.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/private.rs /home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/release/build/thiserror-7e484f2769ca6550/out/private.rs
+
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/release/deps/libthiserror-f3484b5070e5bb7f.rmeta: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/aserror.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/display.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/var.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/private.rs /home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/release/build/thiserror-7e484f2769ca6550/out/private.rs
+
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/lib.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/aserror.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/display.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/var.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.27/src/private.rs:
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/release/build/thiserror-7e484f2769ca6550/out/private.rs:
+
+# env-dep:OUT_DIR=/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/release/build/thiserror-7e484f2769ca6550/out

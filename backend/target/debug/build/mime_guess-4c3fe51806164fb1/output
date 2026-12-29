@@ -1,0 +1,1 @@
+cargo:rustc-env=MIME_TYPES_GENERATED_PATH=/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/debug/build/mime_guess-4c3fe51806164fb1/out/mime_types_generated.rs

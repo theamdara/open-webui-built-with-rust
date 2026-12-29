@@ -1,0 +1,12 @@
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/debug/deps/bitflags-7c966e8f87ad587d.d: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/iter.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/parser.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/traits.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/public.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/internal.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/external.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/external/serde.rs
+
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/debug/deps/libbitflags-7c966e8f87ad587d.rmeta: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/iter.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/parser.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/traits.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/public.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/internal.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/external.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/external/serde.rs
+
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/lib.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/iter.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/parser.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/traits.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/public.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/internal.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/external.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bitflags-2.13.3/src/external/serde.rs:

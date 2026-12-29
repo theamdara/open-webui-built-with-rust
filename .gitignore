@@ -1,0 +1,60 @@
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+Cargo.lock
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data
+/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+.Trashes
+.Spotlight-V100
+.AppleDouble
+.LSOverride
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Frontend
+node_modules
+
+# Build artifacts
+/bin
+/build
+
+# AUR build artifacts
+open-coreui.service
+*.deb
+*.pkg.tar.zst
+/pkg
+/src
+backend/target/        # huge build cache
+frontend/node_modules/ # huge
+data/                  # user database/uploads
+bin/                   # compiled binaries, use GitHub Releases instead
+.env                   # secrets/API keys

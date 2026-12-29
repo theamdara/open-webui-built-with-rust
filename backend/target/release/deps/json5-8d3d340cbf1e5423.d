@@ -1,0 +1,12 @@
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/release/deps/json5-8d3d340cbf1e5423.d: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/de.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/char.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/error.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/ser.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/unicode.rs
+
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/release/deps/libjson5-8d3d340cbf1e5423.rlib: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/de.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/char.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/error.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/ser.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/unicode.rs
+
+/home/tun/open-coreuicpp/open-coreui/depreacted/backend/target/release/deps/libjson5-8d3d340cbf1e5423.rmeta: /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/lib.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/de.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/char.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/error.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/ser.rs /home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/unicode.rs
+
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/lib.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/de.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/char.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/error.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/ser.rs:
+/home/tun/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/json5-1.3.9/src/unicode.rs:
